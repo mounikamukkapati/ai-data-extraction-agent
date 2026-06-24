@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+temp.pdf
+outputs/
+data/*.db
+notebooks/.env
+__pycache__/
+venv/
